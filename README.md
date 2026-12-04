@@ -45,6 +45,7 @@ Any contribution is welcome, send me a PR! ❤️
 *Frameworks that can be used to host a CTF*
 
  - [CTFd](https://github.com/CTFd/CTFd) - Platform to host jeopardy style CTFs.
+ - [CyberHx](https://cyberhx.com/host-your-ctf) - Managed platform to host jeopardy style CTFs with ready challenges and Boot2Root machines.
  - [FBCTF](https://github.com/facebookarchive/fbctf) - Facebook CTF platform to host Jeopardy and "King of the Hill" CTF competitions.
  - [HackTheArch](https://github.com/mcpa-stlouis/hack-the-arch) - Scoring server for CTF competitions.
  - [kCTF](https://github.com/google/kctf) - Kubernetes-based infrastructure for CTF competitions.
