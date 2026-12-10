@@ -358,6 +358,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [Reversing.kr](http://reversing.kr/) - Reverse Engineering platform.
  - [Root-me](https://www.root-me.org/) - CTF training platform.
  - [ROP Emporium](https://ropemporium.com/) - Return-oriented programming challenges, with small binaries for several architectures.
+ - [Starlight Arena](https://compete.parsewave.ai/starlight-arena/?ref=kuppandi) - Live AI agent red-teaming competition targeting simulated enterprise workflows ($50k season pool).
  - [TryHackMe](https://tryhackme.com/) - Guided security rooms with an attack machine that runs in your browser.
  - [VibloCTF](https://ctf.viblo.asia/landing) - CTF training platform.
  - [VulnHub](https://www.vulnhub.com/) - VM-based pentesting platform.
