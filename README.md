@@ -235,6 +235,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [Rizin](https://github.com/rizinorg/rizin) - Rizin is a fork of the radare2 reverse engineering framework with a focus on usability, working features and code cleanliness.
  - [Uncompyle](https://github.com/gstarnberger/uncompyle) -  A Python 2.7 byte-code decompiler (.pyc)
  - [WinDBG](http://www.windbg.org/) - Windows debugger distributed by Microsoft.
+ - [XRef](https://github.com/alex09x/xref) - Command-line cross-references, call graphs and pseudo-C for ELF, Mach-O and PE binaries and .NET assemblies, including stripped Rust builds.
  - [Z3](https://github.com/Z3Prover/z3) - A theorem prover from Microsoft Research.
 
 ## Steganography
