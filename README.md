@@ -94,6 +94,7 @@ Check [solve section for steganography](#steganography-1).
  - [dCode.fr](https://www.dcode.fr/tools-list#cryptography) - Solvers for Crypto, Maths and Encodings online.
  - [Decodify](https://github.com/s0md3v/Decodify) - Detect and decode encoded strings, recursively.
  - [Enigma Machine](https://summersidemakerspace.ca/projects/enigma-machine/) - Universal Enigma Machine Simulator.
+ - [encode-decode.com](https://encode-decode.com/ctf-tools/) – CTF tools with automatic multi-layer decoding, XOR and classical cipher solvers.
  - [FeatherDuster](https://github.com/nccgroup/featherduster) - An automated, modular cryptanalysis tool.
  - [Morse Code Translator](https://morsecode.world/international/translator.html) - Morse code translator and decoder.
  - [Galois](http://web.eecs.utk.edu/~jplank/plank/papers/CS-07-593/) - A fast galois field arithmetic library/toolkit.
