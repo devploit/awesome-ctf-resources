@@ -355,6 +355,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [Pwnable.tw](https://pwnable.tw/) - Pwn/Exploiting platform.
  - [Pwnable.xyz](https://pwnable.xyz/) - Pwn/Exploiting platform.
  - [PWNChallenge](http://pwn.eonew.cn/) - Pwn/Exploiting platform.
+ - [Ratchet Station](https://ratchetstation.dev/) - Always-on web target whose OWASP Top 10 flags get patched after first blood, so each version ships harder.
  - [Reversing.kr](http://reversing.kr/) - Reverse Engineering platform.
  - [Root-me](https://www.root-me.org/) - CTF training platform.
  - [ROP Emporium](https://ropemporium.com/) - Return-oriented programming challenges, with small binaries for several architectures.
