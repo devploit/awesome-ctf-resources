@@ -88,6 +88,7 @@ Check [solve section for steganography](#steganography-1).
  - [Braille Translator](https://www.branah.com/braille-translator) - Translate from braille to text.
  - [CaesarCipher.org](https://caesarcipher.org/) - Browser-based classical cipher encoders, decoders, identification and letter-frequency analysis tools for puzzles and beginner CTF practice.
  - [Ciphey](https://github.com/Ciphey/Ciphey) - Tool to automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes.
+ - [ConvertSymbols Cipher Identifier](https://convertsymbols.com/cipher-identifier) - Paste ciphertext to get ranked guesses (Caesar, Vigenere, Atbash, Baconian, A1Z26, Base64, binary, Morse) with one-click decoders.
  - [Crib Drag](https://toolbox.lotusfa.com/crib_drag/) - One-Time Pad (OTP) cracking tool.
  - [CyberChef](https://gchq.github.io/CyberChef/) - A web app for encryption, encoding, compression and data analysis.
  - [Cryptii](https://cryptii.com/) - Modular conversion, encoding and encryption online.
