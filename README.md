@@ -391,6 +391,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
 
 ## Courses
 
+ - [ByteToFlag](https://bytetoflag.com/) - Free story-driven reverse engineering course for beginners: read file signatures and compare bytes in the browser, then follow a program check in Ghidra.
  - [RansomLeak Application Security](https://ransomleak.com/catalogue/application-security/) - Free browser-based exercises for exploiting and fixing the OWASP Top 10.
  - [Roppers Bootcamp](https://www.roppers.org/courses/ctf) - CTF Bootcamp.
 
