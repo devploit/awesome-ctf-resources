@@ -105,6 +105,7 @@ Check [solve section for steganography](#steganography-1).
  - [PKCrack](https://www.unix-ag.uni-kl.de/~conrad/krypto/pkcrack.html) - PkZip encryption cracker.
  - [Polybius Square Cipher](https://www.braingle.com/brainteasers/codes/polybius.php) - Table that allows someone to translate letters into numbers.
  - [Quipqiup](https://quipqiup.com/) - Automated cryptogram solver.
+ - [Repixify Letter to Number Converter](https://www.repixify.com/tools/letter-to-number-converter) - Zero-AI client-side encoder/decoder supporting A1Z26, A0Z25, Reverse A1Z26, Phone T9, Tap Code, ASCII, Hex, Binary, and unspaced A1Z26 word segmentation.
  - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) - RSA multi attacks tool.
  - [RSATool](https://github.com/ius/rsatool) - Tool to to calculate RSA and RSA-CRT parameter.
  - [Rumkin Cipher Tools](http://rumkin.com/tools/cipher/) - Collection of ciphhers/encoders tools.
