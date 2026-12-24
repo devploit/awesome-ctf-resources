@@ -359,6 +359,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [Root-me](https://www.root-me.org/) - CTF training platform.
  - [ROP Emporium](https://ropemporium.com/) - Return-oriented programming challenges, with small binaries for several architectures.
  - [TryHackMe](https://tryhackme.com/) - Guided security rooms with an attack machine that runs in your browser.
+ - [VibeHacking Wargame](https://lsszz2100.github.io/VibeHacking/wargame/) - Free browser game with a simulated terminal, from beginner web and crypto tasks to cloud and AI security. English and Korean, no sign-up.
  - [VibloCTF](https://ctf.viblo.asia/landing) - CTF training platform.
  - [VulnHub](https://www.vulnhub.com/) - VM-based pentesting platform.
  - [W3Challs](https://w3challs.com/) - Hacking/CTF platform.
