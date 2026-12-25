@@ -372,6 +372,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
 *Self-hosted CTFs*
 
  - [AWSGoat](https://github.com/ine-labs/AWSGoat) - A Damn Vulnerable AWS Infrastructure.
+ - [Break the Grader](https://github.com/dmar1313/break-the-grader) - Free open-source challenge: audit a fake company, write findings with proof, and try to get the grading engine to accept information it shouldn't. Unproven points mean a higher tier than you earned — that's the vulnerability.
  - [CICD-goat](https://github.com/cider-security-research/cicd-goat) - A deliberately vulnerable CI/CD environment. Learn CI/CD security through multiple challenges.
  - [Damn Vulnerable Web Application](https://dvwa.co.uk/) - PHP/MySQL web application that is damn vulnerable.
  - [GCPGoat](https://github.com/ine-labs/GCPGoat) - A Damn Vulnerable GCP Infrastructure.
