@@ -357,6 +357,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [PWNChallenge](http://pwn.eonew.cn/) - Pwn/Exploiting platform.
  - [Reversing.kr](http://reversing.kr/) - Reverse Engineering platform.
  - [Root-me](https://www.root-me.org/) - CTF training platform.
+ - [ROOT RUN](https://rootrun.dev/) - Browser-based Linux command typing platform with 250 questions (from basics to CTF investigation) and 20 command guides; no VM or login needed.
  - [ROP Emporium](https://ropemporium.com/) - Return-oriented programming challenges, with small binaries for several architectures.
  - [TryHackMe](https://tryhackme.com/) - Guided security rooms with an attack machine that runs in your browser.
  - [VibloCTF](https://ctf.viblo.asia/landing) - CTF training platform.
