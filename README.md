@@ -332,6 +332,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [Dreamhack.io](https://dreamhack.io/wargame) - Online wargame.
  - [echoCTF.RED](https://echoctf.red/) - Online Hacking Laboratories.
  - [Ethernaut](https://ethernaut.openzeppelin.com/) - Smart contract hacking wargame by OpenZeppelin, one Solidity level at a time.
+ - [Exorvio](https://exorvio.com/) - Beginner challenges in the browser, grouped by topic, with a free daily challenge.
  - [Exploit Education](https://exploit.education/) - Downloadable VMs with Linux exploitation levels (Phoenix, Nebula, Fusion and more).
  - [Flagyard](https://flagyard.com/) - An Online Playground of Hands-on Cybersecurity Challenges.
  - [flAWS](http://flaws.cloud/) - AWS misconfiguration challenges where each level gives you the way into the next.
@@ -348,7 +349,7 @@ A lightweight, online service for when you don’t have the time, resources, or 
  - [OSINT Arena](https://osintarena.com) - Geoguessr for OSINT Investigations - challenge the OSINT community and climb the leaderboard.
  - [OverTheWire](https://overthewire.org/wargames/) - Wargame offered by the OverTheWire community.
  - [ParrotCTFs](https://parrot-ctfs.com/) - Jeopardy Style Hacking Playground. 
- - [picoCTF](https://picoctf.org/) - Beginner-friendly CTF platform.
+ - [picoCTF](https://cylabacademy.org/) - Beginner-friendly CTF platform, now called CyLab Security Academy.
  - [Pwn.college](https://pwn.college/) - Education platform to learn about, and practice, core cybersecurity concepts.
  - [PWN.TN](https://pwn.tn/) - Educational and non commercial wargame.
  - [Pwnable.kr](http://pwnable.kr/) - Pwn/Exploiting platform.
