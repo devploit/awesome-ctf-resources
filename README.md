@@ -45,6 +45,7 @@ Any contribution is welcome, send me a PR! ❤️
 *Frameworks that can be used to host a CTF*
 
  - [CTFd](https://github.com/CTFd/CTFd) - Platform to host jeopardy style CTFs.
+   - [Repolis 3D City Frontend](https://github.com/srihari-codes/ctfd-frontend-3d-city) - Drop-in walkable 3D city frontend plugin for self-hosted CTFd 3.8.x (~488 KiB gzipped, zero CDN, no build step).
  - [FBCTF](https://github.com/facebookarchive/fbctf) - Facebook CTF platform to host Jeopardy and "King of the Hill" CTF competitions.
  - [HackTheArch](https://github.com/mcpa-stlouis/hack-the-arch) - Scoring server for CTF competitions.
  - [kCTF](https://github.com/google/kctf) - Kubernetes-based infrastructure for CTF competitions.
